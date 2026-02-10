@@ -84,7 +84,7 @@ ML-powered monitoring for detecting data quality issues and anomalies
 
 - 📈 Deployed 15+ ML models to production serving millions of users
 - 🎯 Improved model performance by 35% average across multiple projects
-- 👥 Led cross-functional teams of 5-8 data scientists and engineers
+- 👥 Mentored cross-functional teams of data scientists and engineers
 - 📝 Published research on ML optimization techniques
 - 🎤 Speaker at data science meetups and internal tech talks
 
